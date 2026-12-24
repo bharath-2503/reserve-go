@@ -1,0 +1,80 @@
+[
+  {
+    "model": "booking.service",
+    "pk": 1,
+    "fields": {
+      "kind": "hotel",
+      "name": "The Palm Retreat",
+      "area": "ECR, Chennai",
+      "image": "/images/hotel.jpg",
+      "price": 4200,
+      "capacity": 2,
+      "description": "A private double room with a pool view and breakfast for two."
+    }
+  },
+  {
+    "model": "booking.service",
+    "pk": 2,
+    "fields": {
+      "kind": "barber",
+      "name": "The Classic Cut",
+      "area": "Anna Nagar, Chennai",
+      "image": "/images/barber.jpg",
+      "price": 450,
+      "capacity": 1,
+      "description": "A one-hour appointment for a haircut, beard trim and styling."
+    }
+  },
+  {
+    "model": "booking.service",
+    "pk": 3,
+    "fields": {
+      "kind": "hall",
+      "name": "Ivory Grand Hall",
+      "area": "T. Nagar, Chennai",
+      "image": "/images/hall.jpg",
+      "price": 45000,
+      "capacity": 300,
+      "description": "A full-day celebration space with banquet seating, stage lighting and parking."
+    }
+  },
+  {
+    "model": "booking.service",
+    "pk": 4,
+    "fields": {
+      "kind": "hotel",
+      "name": "Maison Park",
+      "area": "Adyar, Chennai",
+      "image": "/images/room.jpg",
+      "price": 3100,
+      "capacity": 3,
+      "description": "A family suite with air conditioning and a quiet workspace."
+    }
+  },
+  {
+    "model": "booking.service",
+    "pk": 5,
+    "fields": {
+      "kind": "hall",
+      "name": "Garden Pavilion",
+      "area": "Besant Nagar, Chennai",
+      "image": "/images/venue.jpg",
+      "price": 32000,
+      "capacity": 150,
+      "description": "A garden setting for a reception or family celebration."
+    }
+  },
+  {
+    "model": "booking.service",
+    "pk": 6,
+    "fields": {
+      "kind": "barber",
+      "name": "Oak & Blade",
+      "area": "Mylapore, Chennai",
+      "image": "/images/cut.jpg",
+      "price": 350,
+      "capacity": 1,
+      "description": "A one-hour grooming session with a consultation and precision haircut."
+    }
+  }
+]

@@ -1,0 +1,384 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #142340;
+  font:
+    15px/1.5 Inter,
+    Arial,
+    sans-serif;
+  --blue: #245ce7;
+}
+button,
+a,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button,
+a,
+.row,
+.tabs,
+.links,
+nav,
+.search,
+.photo span,
+.card p,
+article,
+footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+button,
+a {
+  background: none;
+  border: 0;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0;
+  justify-content: center;
+}
+button:hover,
+a:hover,
+.active,
+.panel a,
+.card a,
+b {
+  color: var(--blue);
+}
+button:disabled {
+  opacity: 0.6;
+}
+svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+main,
+nav,
+footer {
+  width: min(1180px, 91%);
+  margin: auto;
+}
+nav {
+  height: 84px;
+  gap: 24px;
+  font-size: 14px;
+}
+.links {
+  margin: auto;
+  gap: 34px;
+}
+.logo {
+  font-size: 26px;
+  color: var(--blue);
+  letter-spacing: -1px;
+  font-weight: 800;
+}
+.logo svg {
+  width: 36px;
+  height: 36px;
+  stroke-width: 2.4;
+}
+.btn,
+.selected {
+  background: var(--blue);
+  color: white;
+  padding: 12px 23px;
+  border-radius: 11px;
+}
+.btn:hover,
+.selected:hover {
+  background: #1443be;
+  color: white;
+}
+.hero {
+  border-radius: 24px;
+  background:
+    linear-gradient(90deg, #041a3eee, #092444a8 42%, #07183405 87%),
+    url("/images/hero.jpg") center 57% / cover;
+  color: white;
+  padding: 48px 5%;
+}
+.hero h1 {
+  font-size: clamp(42px, 4.7vw, 68px);
+  line-height: 1.03;
+  letter-spacing: -0.05em;
+  margin: 0;
+}
+.hero p {
+  font-size: 17px;
+  margin: 18px 0 28px;
+}
+.search {
+  background: white;
+  color: #657188;
+  border-radius: 15px;
+  padding: 7px 7px 7px 20px;
+  width: min(100%, 600px);
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  padding: 8px;
+}
+.search > svg {
+  width: 22px;
+  height: 22px;
+}
+section {
+  padding: 36px 0;
+}
+.row,
+article,
+footer {
+  justify-content: space-between;
+}
+h2,
+h1,
+h3,
+p {
+  margin: 0;
+}
+h2 {
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+select,
+input {
+  border: 1px solid #dce2ed;
+  border-radius: 10px;
+  padding: 10px;
+  background: white;
+}
+.row select {
+  font-size: 14px;
+}
+.tabs {
+  gap: 12px;
+  margin: 20px 0 26px;
+  flex-wrap: wrap;
+}
+.tabs button {
+  border: 1px solid #dce2ed;
+  border-radius: 30px;
+  padding: 10px 19px;
+  font-size: 14px;
+}
+.selected {
+  border-color: transparent !important;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+.card {
+  border: 1px solid #e3e7ee;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px #0a204708;
+}
+.photo {
+  position: relative;
+  aspect-ratio: 1.8;
+}
+.photo img,
+.panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+}
+.photo span,
+.photo button {
+  position: absolute;
+  top: 14px;
+  border-radius: 22px;
+  background: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 8px 12px;
+  left: 14px;
+}
+.photo span svg {
+  color: var(--blue);
+  width: 16px;
+}
+.photo button {
+  left: auto;
+  right: 14px;
+  padding: 10px;
+}
+h3 {
+  margin: 17px 20px 5px;
+  font-size: 21px;
+  letter-spacing: -0.6px;
+}
+.card p,
+.panel p,
+article p,
+small {
+  color: #657188;
+}
+.card p {
+  margin: 0 20px;
+  font-size: 14px;
+  gap: 5px;
+}
+.card .row {
+  border-top: 1px solid #e6ebf4;
+  margin: 16px 20px 0;
+  padding: 15px 0;
+  font-size: 14px;
+  color: #627086;
+}
+.card strong {
+  color: #142340;
+  font-size: 19px;
+}
+.panel {
+  display: grid;
+  gap: 16px;
+  max-width: 490px;
+  padding: 28px;
+  margin: 32px auto;
+  border: 1px solid #dce2ed;
+  border-radius: 18px;
+  box-shadow: 0 10px 50px #17325c10;
+}
+.panel img {
+  position: static;
+  height: 160px;
+  border-radius: 12px;
+}
+.panel label {
+  display: grid;
+  gap: 6px;
+}
+.panel h1 {
+  line-height: 1.15;
+}
+article {
+  border-bottom: 1px solid #ddd;
+  padding: 25px 0;
+}
+article button,
+[role="alert"] {
+  color: #b52437;
+}
+footer {
+  border-top: 1px solid #eee;
+  padding: 22px 0;
+  color: #657188;
+  font-size: 14px;
+  margin-top: 40px;
+}
+main {
+  min-height: 75vh;
+}
+@media (max-width: 950px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .links {
+    gap: 16px;
+  }
+}
+@media (max-width: 760px) {
+  nav {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 16px 0;
+    gap: 16px;
+  }
+  .logo {
+    margin-right: auto;
+    font-size: 22px;
+  }
+  .links {
+    order: 4;
+    width: 100%;
+    justify-content: space-between;
+    font-size: 13px;
+    gap: 6px;
+  }
+  .hero {
+    padding: 36px 18px;
+    background-position: center;
+  }
+  .hero p {
+    font-size: 15px;
+  }
+  .btn {
+    padding: 10px 14px;
+  }
+  .search {
+    padding-left: 7px;
+    gap: 2px;
+  }
+  .search svg {
+    display: none;
+  }
+  .search input {
+    font-size: 13px;
+  }
+  .tabs {
+    gap: 8px;
+  }
+  .tabs button {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+  h2 {
+    font-size: 23px;
+  }
+  .row select {
+    max-width: 130px;
+    font-size: 13px;
+  }
+  .panel {
+    padding: 18px;
+    margin: 12px auto;
+  }
+  article {
+    align-items: start;
+    flex-direction: column;
+  }
+  section {
+    padding-top: 24px;
+  }
+}
+@media (max-width: 620px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: clamp(30px, 9.3vw, 44px);
+  }
+}
+@media (max-width: 450px) {
+  .hero {
+    background-image:
+      linear-gradient(90deg, #041a3ee6, #09244452), url("/images/hero.jpg");
+  }
+  .row select {
+    max-width: 111px;
+  }
+  .card .row {
+    font-size: 13px;
+  }
+}
+.logo {color:#142340; white-space:nowrap}
+.logo em {font-style:normal;color:var(--blue)}
+.logo svg {background:var(--blue);color:white;border-radius:11px;padding:6px}
+.hero h1 span {color:#a4e4ff}
+.card {transition:box-shadow .18s}
+.card:hover {box-shadow:0 8px 30px #10275618}
+.notice {margin-top:18px;padding:15px;border-radius:12px;background:#dcf7ec;color:#07533f}
+@media(max-width:385px){nav{gap:9px}.logo{font-size:19px}.logo svg{width:29px;height:29px}.btn{padding:10px}}
